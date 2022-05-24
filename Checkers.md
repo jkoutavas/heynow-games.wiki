@@ -11,3 +11,6 @@ Right now, I'm focused on building out the game mechanics, which are very nicely
 The look and feel of the game is very simple and rough at this stage of development. I'll occasionally post videos here as development progresses. 
 
 https://user-images.githubusercontent.com/1264625/169926233-071e0192-ae8c-4386-9b2f-d8312803bc7c.mov
+
+
+
